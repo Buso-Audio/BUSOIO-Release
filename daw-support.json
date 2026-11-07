@@ -1,6 +1,6 @@
 {
   "schema": 6,
-  "generated": "2026-10-29",
+  "generated": "2026-11-07",
   "driverVersion": null,
   "tiers": [
     {
@@ -11,7 +11,7 @@
       "features": [
         {
           "title": "Direct parameter control",
-          "detail": "Controls are adjusted at their source rather than by steering a mouse pointer around the screen, so each finger works on its own parameter at the same time."
+          "detail": "Each finger works on its own control at the same time, so nothing waits its turn."
         },
         {
           "title": "Multi-touch faders",
@@ -35,7 +35,7 @@
       "features": [
         {
           "title": "Zoom that knows the application",
-          "detail": "Pinching drives the application's own zoom rather than a generic shortcut, so it zooms the arrangement instead of the interface."
+          "detail": "Pinching zooms the arrangement itself, not the interface around it."
         },
         {
           "title": "Separate horizontal and vertical zoom",
@@ -52,7 +52,7 @@
       "label": "Basic",
       "summary": "Precision touch",
       "universal": true,
-      "description": "Applies to every application on your Mac, whether or not it is listed here. The application responds to touch exactly as it would to a precision mouse.",
+      "description": "Applies to every application on your Mac, whether or not it is listed here. Touch lands exactly where your finger is.",
       "features": [
         {
           "title": "Tap to click",
@@ -76,7 +76,7 @@
         },
         {
           "title": "Pinch to zoom",
-          "detail": "Pinching zooms in any application that follows the standard macOS zoom shortcut."
+          "detail": "Pinching zooms in applications that offer zoom."
         }
       ]
     }
@@ -543,7 +543,7 @@
       "vendor": "Cockos",
       "category": "daw",
       "tier": "advanced",
-      "note": "Multi-fader control needs “Ignore mousewheel on all faders” turned off in REAPER Settings › Editing Behavior › Mouse. BUSOIO warns if it is on.",
+      "note": null,
       "controls": [
         {
           "title": "Multi-fader control",
